@@ -38,11 +38,29 @@ Keep in mind that the path of your database folder is a hard coded path in the C
 
 <h1> Config file <h1>
 
-There are 4 primary things we must check in this file.
-1. address, port, and API key
-2. dataset_path
-3. device file paths
-4. log level
+Before we can run the daemon there are a few things we need to check are configured correctly for your system in the JSON config file. address, port, API key, dataset_path, device file paths, and the log level are primarily what we need to check.
+
+<h2> address, port, and API key <h2>
+
+It is likely you can leave all 3 of these unchanged as "0.0.0.0", 9857, and "v5*A2m4d" respectively. The address only needs to be changed if your running a multihost environment and the port and API key only need to be changed for security needs. 
+
+Take note of the port and API key both will be needed for your python script to properly connect to the daemon host.
+
+<h2> dataset_path <h2>
+
+
+
+<h2> device file paths <h2>
+
+Make note of the quantity of boards you are running in the host. It is likely you wont need to change any of the nodes.
+
+There should be 3 nodes per card for each of the 3 lanes of 7 DCE engines. ensure that you have the correct qty of nodes for the qty of cards you are running. For each node ensure that the correct read & write device files are linked to their respective node. More about nodes can be read in the [Software architecture](ADD LINK) section of the wiki
+
+If you are running 1 card see [????? section] about changing the name of the device file. TODO this is a temporary fix until i can get the DCE progammer to support single and multi card configurations
+
+<h2> log level <h2>
+
+
 
 <h1> (optional) Making iflexd a service <h1>
 
