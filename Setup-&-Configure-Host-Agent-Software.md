@@ -48,6 +48,17 @@ Take note of the port and API key both will be needed for your python script to 
 
 <h2> dataset_path <h2>
 
+This is the path to the folder containing the database files uploaded to the VSX card during operation. 
+
+There are 2 things that you must pay attention to. the name of the folder
+
+```
+"dataset_path": {
+    "user": "/srv/ftp/nickr/",
+    "nearist": "/srv/ftp/nearist/"
+  },
+```
+
 
 
 <h2> device file paths <h2>
@@ -60,7 +71,11 @@ If you are running 1 card see [????? section] about changing the name of the dev
 
 <h2> log level <h2>
 
+The Log level can effect performance, so it is recommended that you leave it at minimal levels for normal operation. 
 
+There are 4 different log levels:
+
+TODO table of log levels
 
 <h1> (optional) Making iflexd a service <h1>
 
