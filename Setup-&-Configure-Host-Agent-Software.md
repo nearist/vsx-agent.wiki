@@ -81,3 +81,4 @@ TODO table of log levels
 
 In this section we talk about configuring iflexd to be a service so that running and stopping the daemon is a little bit cleaner.
 
+I primarily follow the guide from frdmn's [service-daemon repo](https://github.com/frdmn/service-daemons)
